@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Java build files
+Backend/target/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+Frontend/meal_plan.pdf
+Frontend/progress_data.csv
