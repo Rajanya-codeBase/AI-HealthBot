@@ -945,7 +945,7 @@ def progress_tracker(backend_session):
         try:
 
             response = backend_session.post(
-                "http://localhost:8080/api/progress/save",
+                "https://ai-healthbot-mxs3.onrender.com/api/progress/save",
                 json=payload,
                 timeout=15
             )
@@ -981,7 +981,7 @@ def progress_tracker(backend_session):
     try:
 
         response = backend_session.get(
-            "http://localhost:8080/api/progress/my-records",
+            "https://ai-healthbot-mxs3.onrender.com/api/progress/my-records",
             timeout=15
         )
 

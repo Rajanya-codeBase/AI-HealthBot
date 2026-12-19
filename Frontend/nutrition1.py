@@ -18,7 +18,7 @@ load_dotenv()
 
 API_BASE_URL = os.getenv(
     "SPRING_BOOT_API_URL",
-    "http://localhost:8080"
+    "https://ai-healthbot-mxs3.onrender.com"
 ).rstrip("/")
 
 GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
